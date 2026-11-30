@@ -63,3 +63,13 @@ use exact-host DNS rules for dedicated trackers, URL rules for shared hosts,
 and site-scoped cosmetic rules for server-rendered ad space. Timing alone does
 not establish causation. DNS lists remain unchanged (323 baseline / 335 strict).
 Browser subscription is prepared but not installed in the user's browser.
+
+2026-11-30 — Live-network recheck and workflow guardrails
+Fresh Yahoo capture confirmed failures for listed ad hosts and three new
+successful telemetry/script endpoints. Added beacon.bidder.taboola.com,
+navvy.media.net and maturequart.com to the existing rebuild-selected baseline.
+Baseline: 326 hosts; strict: 338. Details: audits/2026-11-30-yahoo-recheck.txt.
+Added AGENTS.md requiring Pi-hole rebuild integration for new source lists,
+clear DNS/browser distinctions, and evidence before diagnosing reported ads.
+The sampled page showed empty ad space; browser-only cleanup is not applied
+by the Pi-hole rebuild. No live rebuild or cache flush performed.

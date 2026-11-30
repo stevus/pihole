@@ -31,7 +31,7 @@ Each entry uses hosts format: `0.0.0.0 hostname`. This blocks that exact hostnam
 
 Use `rebuild.py` on the Pi-hole host for a full replacement workflow. No hosting
 is required. Edit `rebuild-lists.txt` to choose local hosts files; it currently
-selects both `ads-trackers.txt` and `optional-services.txt` (335 hosts, including
+selects both `ads-trackers.txt` and `optional-services.txt` (338 hosts, including
 the optional service blocks). Paths are relative to the configuration file.
 
 ```sh

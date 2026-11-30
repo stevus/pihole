@@ -351,6 +351,11 @@
 0.0.0.0 yahoo-bidout-d.openx.net
 0.0.0.0 yahoo-match.dotomi.com
 
+# Additional ad telemetry / script host observed during live DNS recheck
+0.0.0.0 beacon.bidder.taboola.com
+0.0.0.0 maturequart.com
+0.0.0.0 navvy.media.net
+
 # Source: optional-services.txt
 # Personal blocklist: optional services
 # Exact-hostname blocks for Pi-hole. Manually curated from browsing observations.

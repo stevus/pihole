@@ -1,0 +1,32 @@
+Yahoo recheck using current network DNS, without simulated browser blocking
+
+441 HTTP(S) request attempts recorded during a fresh Chrome visit with scrolling.
+Previously listed advertising hosts produced no recorded HTTP responses in this
+capture. Failure events were observed for Google's GPT, Taboola loader, Yahoo
+signals and analytics, and other ad endpoints. Some requests had no terminal
+response/failure event when recording ended; do not count those as successful.
+The inspected screenshot shows empty Advertisement space alongside Yahoo
+shopping/deals articles. No loaded creative was visible in that screenshot.
+This is not proof of the exact content in the user's existing browser session.
+
+Three new successful endpoints absent from the selected lists:
+- navvy.media.net /log: HTTP 200; advertising bidder telemetry.
+- beacon.bidder.taboola.com /bidError: HTTP 204; advertising bidder error telemetry.
+- maturequart.com /script/www.yahoo.com.js: HTTP 200; script host also covered
+  by the downloaded HaGeZi Pro and StevenBlack lists.
+Added these exact hosts to ads-trackers.txt, already selected by rebuild-lists.txt.
+These responses establish additional traffic, not proof of visible ad delivery.
+
+DNS verification:
+The configured network resolver directly returned 0.0.0.0 for cdn.taboola.com,
+pbs.yahoo.com, and trc.taboola.com. A preceding system getaddrinfo lookup returned
+public addresses for cdn.taboola.com, consistent with stale local cache state.
+The fresh Chrome capture nevertheless recorded failures for that loader.
+No cache was flushed and no live DNS configuration was changed.
+
+Workflow verification:
+rebuild.py consumes ads-trackers.txt and optional-services.txt. It does not
+consume or apply browser-filters.txt. Publishing via that tool therefore cannot
+remove the server-rendered placeholder HTML. The DNS blocking is demonstrably
+active for sampled hosts. New domain entries still require a subsequent rebuild
+on the Pi-hole host; this task did not run --apply.
