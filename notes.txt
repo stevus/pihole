@@ -1,0 +1,24 @@
+Personal blocklist maintenance notes
+
+2026-11-30 — Initial seed
+Imported 48 advertising/tracking/marketing hosts and 12 optional service hosts
+from a fresh-browser network audit. No new hosts were added during conversion
+to personal lists. Classifications are based on observed behavior and the
+original audit; some shared hosts have legitimate uses.
+
+Original source site: comicbook.com
+Original capture: 171 external HTTP(S) requests across 60 hostnames, including
+scroll-triggered traffic. No consent controls or advertisements were clicked.
+
+Pending review:
+- trx-hub.com: suspected tracking pixel; ownership unverified.
+- Shared marketing hosts: review for breakage during normal browsing.
+- Optional service hosts: enable only when their functionality is unwanted.
+
+Template for future changes:
+Date:
+Hostname:
+Action: add / remove / move / review
+Observed on (site hostname only):
+Reason and evidence:
+Functional impact / verification:

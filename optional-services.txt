@@ -1,0 +1,28 @@
+# Personal blocklist: optional services
+# Exact-hostname blocks for Pi-hole. Manually curated from browsing observations.
+# Applies across all sites for assigned clients. See README.md for maintenance.
+# Optional: blocks functional services and may break page features or access.
+
+# Bot protection / detection; possible site breakage if blocked
+0.0.0.0 client.px-cloud.net
+0.0.0.0 collector-pxebumdlwe.px-cloud.net
+0.0.0.0 ift.px-cloud.net
+
+# Comments / assets
+0.0.0.0 a.disquscdn.com
+0.0.0.0 c.disquscdn.com
+0.0.0.0 disqus.com
+0.0.0.0 preprod-comicbook.disqus.com
+
+# Consent management
+0.0.0.0 cdn.privacy-mgmt.com
+
+# Fonts
+0.0.0.0 fonts.googleapis.com
+0.0.0.0 fonts.gstatic.com
+
+# Google News follow widget
+0.0.0.0 news.google.com
+
+# Newsletter embed
+0.0.0.0 embeds.beehiiv.com

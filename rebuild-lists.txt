@@ -1,0 +1,3 @@
+# Local hosts files to load, relative to this file. One path per line.
+ads-trackers.txt
+optional-services.txt
