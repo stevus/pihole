@@ -46,7 +46,9 @@ subscriptions and manual exact/regex allow/deny rules**, and inserts fresh
 subscriptions to snapshots of your chosen local files. It then runs
 `pihole -g -f`, checks that Gravity contains the expected domains for every
 list, and runs `pihole reloadlists`. No merge or incremental list edit occurs.
-Clients and groups remain; all new lists use the enabled **Default group**.
+Clients and groups remain; all new lists use only the **Filtered group**, looked
+up by name. This group must already exist and be enabled; otherwise the script
+stops before clearing any lists. Automatic Default group assignments are removed.
 Clients assigned exclusively to other groups will need their assignments changed
 if they should use these lists.
 

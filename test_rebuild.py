@@ -12,8 +12,8 @@ class RebuildTests(unittest.TestCase):
         self.addCleanup(db.close)
         db.executescript('''
             PRAGMA foreign_keys=ON;
-            CREATE TABLE "group" (id INTEGER PRIMARY KEY);
-            INSERT INTO "group" VALUES (0), (1);
+            CREATE TABLE "group" (id INTEGER PRIMARY KEY, name TEXT UNIQUE, enabled INTEGER);
+            INSERT INTO "group" VALUES (0, 'Default', 1), (1, 'Filtered', 1);
             CREATE TABLE client (id INTEGER PRIMARY KEY);
             INSERT INTO client VALUES (7);
             CREATE TABLE adlist (id INTEGER PRIMARY KEY, address TEXT UNIQUE,
@@ -32,6 +32,9 @@ class RebuildTests(unittest.TestCase):
             INSERT INTO domainlist_by_group VALUES (1, 1);
             INSERT INTO gravity VALUES ('old.example', 1);
             INSERT INTO antigravity VALUES ('allowed.example', 1);
+            CREATE TRIGGER default_adlist_group AFTER INSERT ON adlist BEGIN
+                INSERT INTO adlist_by_group VALUES (NEW.id, 0);
+            END;
         ''')
         return db
 
@@ -43,9 +46,10 @@ class RebuildTests(unittest.TestCase):
         self.assertEqual(db.execute('SELECT address FROM adlist').fetchall(), [('file:///new.txt',)])
         for table in ('domainlist', 'domainlist_by_group', 'gravity', 'antigravity'):
             self.assertEqual(db.execute(f'SELECT count(*) FROM {table}').fetchone(), (0,))
-        self.assertEqual(db.execute('SELECT group_id FROM adlist_by_group').fetchall(), [(0,)])
+        self.assertEqual(db.execute('SELECT group_id FROM adlist_by_group').fetchall(), [(1,)])
         self.assertEqual(db.execute('SELECT * FROM client').fetchall(), [(7,)])
-        self.assertEqual(db.execute('SELECT * FROM "group"').fetchall(), [(0,), (1,)])
+        self.assertEqual(db.execute('SELECT * FROM "group"').fetchall(),
+                         [(0, 'Default', 1), (1, 'Filtered', 1)])
         self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(), [])
 
     def test_failed_insert_rolls_back_deletions(self):
@@ -55,6 +59,17 @@ class RebuildTests(unittest.TestCase):
         self.assertEqual(db.execute('SELECT address FROM adlist').fetchall(), [('old',)])
         self.assertEqual(db.execute('SELECT domain FROM gravity').fetchall(), [('old.example',)])
         self.assertEqual(db.execute('SELECT domain FROM domainlist').fetchall(), [('old.example',)])
+
+    def test_missing_or_disabled_filtered_group_leaves_lists_intact(self):
+        for change in ('UPDATE "group" SET enabled=0 WHERE id=1',
+                       'UPDATE "group" SET name=\'Other\' WHERE id=1'):
+            db = self.database()
+            db.execute(change)
+            db.commit()
+            with self.assertRaisesRegex(ValueError, 'Filtered group'):
+                replace_lists(db, [('file:///new.txt', 'new')])
+            self.assertEqual(db.execute('SELECT address FROM adlist').fetchall(), [('old',)])
+            self.assertEqual(db.execute('SELECT domain FROM gravity').fetchall(), [('old.example',)])
 
     def test_invalid_missing_and_empty_sources_rejected(self):
         with tempfile.TemporaryDirectory() as directory:

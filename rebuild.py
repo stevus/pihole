@@ -13,6 +13,7 @@ import tempfile
 from build import DOMAIN
 
 ROOT = Path(__file__).resolve().parent
+GROUP_NAME = 'Filtered'
 
 
 def read_lists(config):
@@ -49,6 +50,13 @@ def connect(path):
     return db
 
 
+def filtered_group_id(db):
+    row = db.execute('SELECT id, enabled FROM "group" WHERE name=?', (GROUP_NAME,)).fetchone()
+    if row is None or row[1] != 1:
+        raise ValueError('The Filtered group must exist and be enabled')
+    return row[0]
+
+
 def validate_database(db):
     required = {'adlist', 'adlist_by_group', 'domainlist', 'domainlist_by_group',
                 'gravity', 'antigravity', 'group', 'client', 'client_by_group'}
@@ -56,8 +64,7 @@ def validate_database(db):
     if not required <= tables:
         raise ValueError('Expected a Pi-hole v6 gravity database; missing tables: ' +
                          ', '.join(sorted(required - tables)))
-    if db.execute('SELECT enabled FROM "group" WHERE id=0').fetchone() != (1,):
-        raise ValueError('The Default group (id 0) must exist and be enabled')
+    filtered_group_id(db)
     if db.execute('PRAGMA quick_check').fetchall() != [('ok',)]:
         raise ValueError('Database integrity check failed')
 
@@ -66,6 +73,7 @@ def replace_lists(db, sources):
     # Keep deletion and insertion atomic. Preserve schema, clients and groups.
     with db:
         db.execute('BEGIN IMMEDIATE')
+        group_id = filtered_group_id(db)
         for table in ('gravity', 'antigravity', 'adlist_by_group',
                       'domainlist_by_group', 'adlist', 'domainlist'):
             db.execute(f'DELETE FROM {table}')
@@ -73,9 +81,10 @@ def replace_lists(db, sources):
             cursor = db.execute(
                 'INSERT INTO adlist (address, enabled, comment, type) VALUES (?, 1, ?, 0)',
                 (address, f'Local rebuild: {name}'))
-            # Explicit assignment also works on schemas with default-group triggers.
-            db.execute('INSERT OR IGNORE INTO adlist_by_group VALUES (?, 0)',
-                       (cursor.lastrowid,))
+            # Remove any Default assignment created by Pi-hole's insert trigger.
+            db.execute('DELETE FROM adlist_by_group WHERE adlist_id=?', (cursor.lastrowid,))
+            db.execute('INSERT INTO adlist_by_group (adlist_id, group_id) VALUES (?, ?)',
+                       (cursor.lastrowid, group_id))
 
 
 def rebuild(config, apply):
@@ -83,7 +92,7 @@ def rebuild(config, apply):
     print('Replace ALL subscriptions and manual allow/deny rules with:', flush=True)
     for name, domains in lists:
         print(f'  {name}: {len(domains)} domains', flush=True)
-    print('New lists apply to the Default group. Clients and groups are preserved.', flush=True)
+    print('New lists apply to the Filtered group. Clients and groups are preserved.', flush=True)
     if not apply:
         print('Preview only. Run with --apply on the Pi-hole host to rebuild.')
         return
