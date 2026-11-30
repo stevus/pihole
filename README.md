@@ -1,6 +1,6 @@
 # Personal Pi-hole blocklists
 
-Manually curated blocklists to refine over time from sites I visit. The initial entries came from one browsing audit; they are a starting point, not comprehensive coverage of the web.
+Manually curated blocklists to refine over time from sites I visit. Entries come from browsing audits; they are a starting point, not comprehensive coverage of the web. Per-host observations and decisions are recorded in `audits/`, with maintenance summaries in `notes.txt`.
 
 ## Lists
 
@@ -30,7 +30,7 @@ Each entry uses hosts format: `0.0.0.0 hostname`. This blocks that exact hostnam
 
 Use `rebuild.py` on the Pi-hole host for a full replacement workflow. No hosting
 is required. Edit `rebuild-lists.txt` to choose local hosts files; it currently
-selects both `ads-trackers.txt` and `optional-services.txt` (60 hosts, including
+selects both `ads-trackers.txt` and `optional-services.txt` (335 hosts, including
 the optional service blocks). Paths are relative to the configuration file.
 
 ```sh

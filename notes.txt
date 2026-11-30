@@ -22,3 +22,34 @@ Action: add / remove / move / review
 Observed on (site hostname only):
 Reason and evidence:
 Functional impact / verification:
+
+2026-11-30 — Yahoo homepage audit
+Observed on: www.yahoo.com
+Action: added 275 exact advertising/analytics/identity-matching hostnames.
+Capture: fresh Chrome context; loaded homepage, waited 15 seconds, scrolled six
+times with 3-second pauses, then waited another 10 seconds. No ads or consent
+controls clicked. 2,351 HTTP(S) request attempts across 306 hostnames including
+Yahoo itself. Some requests failed; attempts are not confirmed data transfers.
+Existing environment filtering may have limited downstream traffic.
+Evidence: audits/2026-11-30-yahoo.csv records every hostname and decision without
+query strings, cookies, or user identifiers. Corroboration where available:
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
+https://developers.google.com/interactive-media-ads/docs/sdks/html5/client-side/get-started
+
+Retained shared content/CDN, login, consent, location and video playback hosts.
+Deferred udc.yahoo.com and tsdtocl.com because classification is unresolved.
+www.temu.com carried cookie-match requests but also serves the shopping site;
+use browser path filtering if desired rather than denying the entire hostname.
+Optional-services list unchanged. Yahoo telemetry subdomains were included
+where evidence identified measurement, even though they share Yahoo's domain.
+No parent-domain or wildcard blocks were introduced. Lists remain a snapshot
+and do not cover every future auction, region, consent state, or signed-in flow.
+Verification: build.py generation and --check passed; rebuild.py preview loaded
+323 baseline + 12 optional hosts without changing a live Pi-hole. Audit CSV
+counts and decisions were cross-checked against the baseline list.
+A second fresh Chrome visit simulated exact-host blocking of ads-trackers.txt:
+156 request attempts were blocked; the Yahoo homepage rendered its navigation,
+news feed and images (105 loaded image elements). Screenshot reviewed after
+scrolling. Empty ad placeholders remain. This is a homepage smoke check, not a
+DNS-level Pi-hole test; sign-in, Mail, search and full video playback were not tested.

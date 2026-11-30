@@ -1,0 +1,307 @@
+hostname,requests,decision,reason,hagezi_rule,stevenblack_exact
+33across-match.dotomi.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",33across-match.dotomi.com,True
+a.tribalfusion.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",tribalfusion.com,True
+aa.agkn.com,3,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",aa.agkn.com,True
+aax-eu.amazon-adsystem.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",aax-eu.amazon-adsystem.com,True
+acdn.adnxs.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adnxs.com,True
+ad-cdn.technoratimedia.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",technoratimedia.com,True
+ad-delivery.net,2,already blocked,Already in personal list.,ad-delivery.net,True
+ad.360yield.com,6,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",360yield.com,True
+ad.turn.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",turn.com,True
+ads.avads.net,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,avads.net,False
+ads.betweendigital.com,3,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",betweendigital.com,True
+ads.creative-serving.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",creative-serving.com,True
+ads.pubmatic.com,16,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pubmatic.com,True
+ads.scorecardresearch.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",scorecardresearch.com,True
+ads.servenobid.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",servenobid.com,True
+ads.yieldmo.com,14,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",yieldmo.com,True
+adx01.groovinads.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,groovinads.com,False
+aorta.clickagy.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",clickagy.com,True
+ap.lijit.com,11,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",lijit.com,True
+api-ssp.spot.im,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+api.rlcdn.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",rlcdn.com,True
+api.taboola.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",taboola.com,True
+athwartwhoafat.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",athwartwhoafat.com,True
+b1sync.outbrain.com,8,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,outbrain.com,False
+bats.video.yahoo.com,38,added,Observed ad/measurement/cookie-matching traffic; corroborated by StevenBlack.,,True
+beachfront-match.dotomi.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",beachfront-match.dotomi.com,True
+beacon.lynx.cognitivlabs.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",cognitivlabs.com,True
+bh.contextweb.com,16,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",contextweb.com,True
+bpi.rtactivate.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,rtactivate.com,False
+c.bing.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",c.bing.com,True
+c1.adform.net,10,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adform.net,True
+c2shb-oao.ssp.yahoo.com,7,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,ssp.yahoo.com,False
+cadent-match.dotomi.com,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+capi.connatix.com,5,added,Observed ad/measurement/cookie-matching traffic; corroborated by StevenBlack.,,True
+cdn.p-n.io,8,already blocked,Already in personal list.,p-n.io,True
+cdn.taboola.com,11,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",taboola.com,True
+ce.lijit.com,10,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",lijit.com,True
+ced-ns.sascdn.com,1,retained / deferred,Consent-related script on an advertising CDN; deferred to avoid blocking consent functionality.,ced-ns.sascdn.com,False
+census-web.scorecardresearch.com,8,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,scorecardresearch.com,False
+cm-mx.advolve.io,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,advolve.io,False
+cm.adform.net,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adform.net,True
+cm.adgrx.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adgrx.com,True
+cm.ctnsnet.com,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,ctnsnet.com,False
+cm.g.doubleclick.net,46,already blocked,Already in personal list.,g.doubleclick.net,True
+cm.mgid.com,3,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",mgid.com,True
+cms-xch-chicago.33across.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",33across.com,True
+cms-xch.33across.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,33across.com,False
+cms.analytics.yahoo.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",analytics.yahoo.com,True
+cms.quantserve.com,7,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",quantserve.com,True
+consent.cmp.oath.com,1,retained / deferred,Consent management; retained.,,False
+contextual.media.net,7,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",media.net,True
+cookies.nextmillmedia.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by StevenBlack.,,True
+core.iprom.net,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,iprom.net,False
+cpm.vistarsagency.com,4,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,vistarsagency.com,False
+crb.kargo.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",kargo.com,True
+creativecdn.com,11,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",creativecdn.com,True
+cs-rtb.minutemedia-prebid.com,3,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,minutemedia-prebid.com,False
+cs-server-s2s.yellowblue.io,28,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,yellowblue.io,False
+cs.152media-ssp.com,1,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+cs.admanmedia.com,16,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",admanmedia.com,True
+cs.emxdgt.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",emxdgt.com,True
+cs.ingage.tech,10,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,ingage.tech,False
+cs.iqzone.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,iqzone.com,False
+cs.krushmedia.com,4,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,krushmedia.com,False
+cs.loudecho.ai,1,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+cs.media.net,9,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",media.net,True
+cs.minutemedia-prebid.com,24,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,minutemedia-prebid.com,False
+cs.openwebmp.com,22,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,openwebmp.com,False
+cs.seedtag.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,seedtag.com,False
+cs.ssp.cadent.com,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+cs.yellowblue.io,8,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,yellowblue.io,False
+cstb.adsinteractive.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,adsinteractive.com,False
+csync.copper6.com,4,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,csync.copper6.com,False
+csync.loopme.me,11,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",loopme.me,True
+csync.smartadserver.com,3,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",smartadserver.com,True
+csync.smilewanted.com,9,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,smilewanted.com,False
+d.adroll.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adroll.com,True
+d.turn.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",turn.com,True
+d29szjachogqwa.cloudfront.net,1,retained / deferred,Publisher thumbnail image; retained.,,False
+d5p.de17a.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",de17a.com,True
+dcs.ssp.cadent.com,13,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+de.tynt.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",tynt.com,True
+dis.criteo.com,3,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",criteo.com,True
+display.bidder.taboola.com,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,taboola.com,False
+dm-us.hybrid.ai,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,hybrid.ai,False
+dmp.brand-display.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",dmp.brand-display.com,True
+dp1.33across.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",33across.com,True
+dpm.demdex.net,5,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",demdex.net,True
+dsp-cookie.adfarm1.adition.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,adition.com,False
+dsp-service.admatic.de,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,admatic.de,False
+dsp.360yield.com,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,360yield.com,False
+dsp.adkernel.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adkernel.com,True
+dsum-sec.casalemedia.com,8,already blocked,Already in personal list.,casalemedia.com,True
+e1.emxdgt.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",emxdgt.com,True
+e1.ssp.cadent.com,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+eb2.3lift.com,47,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",3lift.com,True
+edge.api.brightcove.com,3,retained / deferred,Video playback API; retained.,,False
+elb.the-ozone-project.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,the-ozone-project.com,False
+emx-match.dotomi.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",emx-match.dotomi.com,True
+et-c-ash.33across.com,14,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,33across.com,False
+eu-u.openx.net,3,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,openx.net,False
+eus.rubiconproject.com,40,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",eus.rubiconproject.com,True
+exchange.appnerve.net,1,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+fastlane.rubiconproject.com,5,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",fastlane.rubiconproject.com,True
+fastly-signed-us-east-1-prod.brightcovecdn.com,14,retained / deferred,Video segments; retained.,,False
+fei.pro-market.net,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pro-market.net,True
+geo.yahoo.com,10,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",geo.yahoo.com,True
+go-as.mediagotechnology.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,mediagotechnology.com,False
+go-eu.mediagotechnology.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,mediagotechnology.com,False
+go.mediagotechnology.com,3,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,mediagotechnology.com,False
+gocm.c.appier.net,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",appier.net,True
+grid-bidder.criteo.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",criteo.com,True
+guce.yahoo.com,1,retained / deferred,Consent records; retained.,,False
+gum.criteo.com,10,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",criteo.com,True
+gumgum-match.dotomi.com,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+gw-iad-bid.ymmobi.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,ymmobi.com,False
+hb.trustedstack.com,4,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,trustedstack.com,False
+hbopenbid.pubmatic.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pubmatic.com,True
+hbx.media.net,3,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",media.net,True
+hde.tynt.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,tynt.com,False
+htlb.casalemedia.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",casalemedia.com,True
+i.clean.gg,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",clean.gg,True
+i.liadm.com,6,already blocked,Already in personal list.,liadm.com,True
+i.w55c.net,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",w55c.net,True
+ib.adnxs.com,31,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adnxs.com,True
+id.rlcdn.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",rlcdn.com,True
+id5-sync.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",id5-sync.com,True
+idpix.media6degrees.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",media6degrees.com,True
+idsync.rlcdn.com,2,already blocked,Already in personal list.,rlcdn.com,True
+idx.liadm.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,liadm.com,False
+image2.pubmatic.com,24,already blocked,Already in personal list.,pubmatic.com,True
+image4.pubmatic.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pubmatic.com,True
+image6.pubmatic.com,5,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pubmatic.com,True
+image8.pubmatic.com,21,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pubmatic.com,True
+images.taboola.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",taboola.com,True
+imasdk.googleapis.com,4,added,Google IMA advertising SDK; observed /js/sdkloader/ima3.js; official Google IMA documentation.,,False
+ipac.ctnsnet.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,ctnsnet.com,False
+jadserve.postrelease.com,15,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",postrelease.com,True
+js-sec.indexww.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",indexww.com,True
+jsapi.login.yahoo.com,1,retained / deferred,Login/device-user API; retained.,,False
+loc.yahoo.com,1,retained / deferred,Location-dependent site features; retained.,,False
+manifest.prod.boltdns.net,8,retained / deferred,Video manifests; retained.,,False
+match.adsrvr.org,16,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adsrvr.org,True
+match.deepintent.com,8,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",deepintent.com,True
+match.prod.bidr.io,15,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",bidr.io,True
+match.sharethrough.com,8,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",sharethrough.com,True
+ml314.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",ml314.com,True
+moca.pbs.yahoo.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,pbs.yahoo.com,False
+ms-cookie-sync.presage.io,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,presage.io,False
+nexus-gateway-prod.media.yahoo.com,11,retained / deferred,Media/content gateway; retained.,,False
+noa.yahoo.com,5,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,noa.yahoo.com,False
+onetag-sys.com,81,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",onetag-sys.com,True
+openweb-match.dotomi.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",openweb-match.dotomi.com,True
+openx-ums.acuityplatform.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,acuityplatform.com,False
+openx2-match.dotomi.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",openx2-match.dotomi.com,True
+opus.analytics.yahoo.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",analytics.yahoo.com,True
+oxp.mxptint.net,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",mxptint.net,True
+p.rfihub.com,10,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",rfihub.com,True
+pagead2.googlesyndication.com,5,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",googlesyndication.com,True
+pbd.yahoo.com,12,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,pbd.yahoo.com,False
+pbs-cs.minutemedia-prebid.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,minutemedia-prebid.com,False
+pbs-cs.openwebmp.com,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,openwebmp.com,False
+pbs-cs.yellowblue.io,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,yellowblue.io,False
+pbs-yahoo-us.ay.delivery,19,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,ay.delivery,False
+pbs.yahoo.com,28,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,pbs.yahoo.com,False
+pcs.ssp.cadent.com,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+pippio.com,1,already blocked,Already in personal list.,pippio.com,True
+pixel-eu.rubiconproject.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pixel-eu.rubiconproject.com,True
+pixel-sync.sitescout.com,10,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pixel-sync.sitescout.com,True
+pixel-us-east.rubiconproject.com,9,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pixel-us-east.rubiconproject.com,True
+pixel-us-west.rubiconproject.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pixel-us-west.rubiconproject.com,True
+pixel.33across.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",33across.com,True
+pixel.onaudience.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",onaudience.com,True
+pixel.rubiconproject.com,24,already blocked,Already in personal list.,pixel.rubiconproject.com,True
+pixel.s3xified.com,3,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,s3xified.com,False
+pixel.tapad.com,16,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",tapad.com,True
+pm-widget.taboola.com,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,taboola.com,False
+pm.w55c.net,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",w55c.net,True
+pmp.mxptint.net,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,mxptint.net,False
+pool.liftdsp.com,4,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+prebid-match.dotomi.com,18,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",prebid-match.dotomi.com,True
+prebid-server.rubiconproject.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",prebid-server.rubiconproject.com,True
+prebid.a-mo.net,10,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,a-mo.net,False
+prebid.cootlogix.com,7,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",cootlogix.com,True
+prebid.media.net,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",media.net,True
+prism-tracking.pacvue.com,1,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+ps.eyeota.net,3,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",eyeota.net,True
+pubads.g.doubleclick.net,3,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",g.doubleclick.net,True
+public-prod-dspcookiematching.dmxleo.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,dmxleo.com,False
+pubmatic-match.dotomi.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pubmatic-match.dotomi.com,True
+px.ads.linkedin.com,3,already blocked,Already in personal list.,ads.linkedin.com,True
+px.mountain.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",mountain.com,True
+r.bidswitch.net,6,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,bidswitch.net,False
+rp.liadm.com,6,already blocked,Already in personal list.,liadm.com,True
+rt.marphezis.com,7,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",marphezis.com,True
+rtb-csync.smartadserver.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",smartadserver.com,True
+rtb-us.pubeasy.io,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+rtb.adentifi.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adentifi.com,True
+rtb.gumgum.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",rtb.gumgum.com,True
+rtb.mfadsrvr.com,15,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",mfadsrvr.com,True
+rtb.nexverse.ai,1,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+rtb.openx.net,5,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",openx.net,True
+rtd-tm.everesttech.net,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+s.ad.smaato.net,3,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",smaato.net,True
+s.amazon-adsystem.com,19,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",s.amazon-adsystem.com,True
+s.c.appier.net,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",appier.net,True
+s.company-target.com,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,company-target.com,False
+s.seedtag.com,31,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",seedtag.com,True
+s.tribalfusion.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",tribalfusion.com,True
+s.yimg.com,104,retained / deferred,"Shared image, script, font and media CDN; includes ad scripts but blocking the host would break content.",,False
+s0.2mdn.net,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",2mdn.net,True
+sb.scorecardresearch.com,1,already blocked,Already in personal list.,scorecardresearch.com,True
+secure-assets.rubiconproject.com,10,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",secure-assets.rubiconproject.com,True
+secure.adnxs.com,32,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adnxs.com,True
+securepubads.g.doubleclick.net,2,already blocked,Already in personal list.,g.doubleclick.net,True
+sg.semasio.net,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,semasio.net,False
+sid.storygize.net,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,storygize.net,False
+signal-service.pbs.yahoo.com,4,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,pbs.yahoo.com,False
+simage2.pubmatic.com,19,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pubmatic.com,True
+simage4.pubmatic.com,6,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",pubmatic.com,True
+srv.bidgx.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,bidgx.com,False
+srv.scalibur.io,17,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,scalibur.io,False
+ssbsync-global.smartadserver.com,13,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",smartadserver.com,True
+ssbsync.smartadserver.com,9,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",smartadserver.com,True
+ssc-cms.33across.com,26,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",33across.com,True
+ssp-sync.criteo.com,18,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",criteo.com,True
+ssp.disqus.com,8,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+ssum-sec.casalemedia.com,8,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",casalemedia.com,True
+ssum.casalemedia.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",casalemedia.com,True
+static.cloudflareinsights.com,1,already blocked,Already in personal list.,cloudflareinsights.com,True
+su.semasio.net,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,semasio.net,False
+synacor-match.dotomi.com,8,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",synacor-match.dotomi.com,True
+sync-tm.everesttech.net,14,added,Observed ad/measurement/cookie-matching traffic; corroborated by StevenBlack.,,True
+sync.1rx.io,41,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",1rx.io,True
+sync.a-mo.net,13,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,a-mo.net,False
+sync.adkernel.com,8,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adkernel.com,True
+sync.adtech.ink,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,adtech.ink,False
+sync.apester.com,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+sync.cootlogix.com,27,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,cootlogix.com,False
+sync.crwdcntrl.net,3,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",crwdcntrl.net,True
+sync.driftpixel.live,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,driftpixel.live,False
+sync.go.sonobi.com,15,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",sonobi.com,True
+sync.ingage.tech,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,ingage.tech,False
+sync.inmobi.com,15,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,sync.inmobi.com,False
+sync.intentiq.com,8,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",intentiq.com,True
+sync.ipredictive.com,9,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",ipredictive.com,True
+sync.iqzonertb.live,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+sync.kueezrtb.com,7,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",kueezrtb.com,True
+sync.mathtag.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",mathtag.com,True
+sync.p7cloud.net,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,p7cloud.net,False
+sync.pmbmonetize.live,16,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+sync.rbstsystems.live,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,rbstsystems.live,False
+sync.resetdigital.co,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,resetdigital.co,False
+sync.richaudience.com,9,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,sync.richaudience.com,False
+sync.serverbid.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",serverbid.com,True
+sync.smartadserver.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",smartadserver.com,True
+sync.srv.stackadapt.com,10,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",stackadapt.com,True
+sync.taboola.com,1,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",taboola.com,True
+sync.technoratimedia.com,76,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",technoratimedia.com,True
+syncingbridge.com,9,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,syncingbridge.com,False
+t.adx.opera.com,18,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",adx.opera.com,True
+t.oa.opera.com,1,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+t.rtbscale.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,rtbscale.com,False
+tb.pbs.yahoo.com,3,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,pbs.yahoo.com,False
+thrtle.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",thrtle.com,True
+tivan.video.yahoo.com,10,added,"Observed video telemetry: /v1/beacons/v1/logs, /metrics and /traces.",,False
+tlx.3lift.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",3lift.com,True
+token.rubiconproject.com,25,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",token.rubiconproject.com,True
+tr.blismedia.com,5,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",blismedia.com,True
+trace.us.rtbwise.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,rtbwise.com,False
+track.bidgx.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,bidgx.com,False
+tracker.adex-rtb.com,1,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+tracker.rtb-stellormedia.com,1,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+tracker.ssp.balance-x.com,1,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+trc.taboola.com,4,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",taboola.com,True
+triplelift-match.dotomi.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",triplelift-match.dotomi.com,True
+tsdtocl.com,2,retained / deferred,Unclassified iframe; insufficient evidence to add.,,False
+u.openx.net,12,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",openx.net,True
+uat-net.technoratimedia.com,6,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,technoratimedia.com,False
+udc.yahoo.com,21,retained / deferred,Shared YQL endpoint; purpose not established from hostname/path alone; deferred.,,False
+uipglob.semasio.net,4,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,semasio.net,False
+um.simpli.fi,5,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",simpli.fi,True
+ums.acuityplatform.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",acuityplatform.com,True
+ups.analytics.yahoo.com,23,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",analytics.yahoo.com,True
+us-trc-events.taboola.com,2,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,taboola.com,False
+us-u.openx.net,38,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",openx.net,True
+us.ck-ie.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,ck-ie.com,False
+us.creativecdn.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,creativecdn.com,False
+user-sync.fwmrm.net,19,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,user-sync.fwmrm.net,False
+usersync.getpublica.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,usersync.getpublica.com,False
+usersync.gumgum.com,27,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,usersync.gumgum.com,False
+usync.ingage.tech,6,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,ingage.tech,False
+ut.pubmatic.com,16,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,pubmatic.com,False
+video-api.yql.yahoo.com,3,retained / deferred,Video stream API; retained.,,False
+visitor-33across.omnitagjs.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,omnitagjs.com,False
+visitor-ow.omnitagjs.com,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,omnitagjs.com,False
+visitor.omnitagjs.com,4,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,omnitagjs.com,False
+vop.sundaysky.com,2,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+wnsrvbjmeprtfrnfx.ay.delivery,3,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,ay.delivery,False
+www.googletagmanager.com,1,already blocked,Already in personal list.,,True
+www.temu.com,4,retained / deferred,Observed advertising cookie-match paths on a shopping hostname; defer to path-based browser filtering.,,False
+www.yahoo.com,115,retained / deferred,Main site and application assets; contains some same-host tracking that DNS cannot isolate.,,False
+x.bidswitch.net,40,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",bidswitch.net,True
+x.usevi.net,4,added,"Observed advertising identity/cookie-matching endpoint within the ad request cascade; classification inferred from request path and context, not external list membership.",,False
+yahoo-bidout-d.openx.net,1,added,Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro.,openx.net,False
+yahoo-match.dotomi.com,2,added,"Observed ad/measurement/cookie-matching traffic; corroborated by HaGeZi Pro, StevenBlack.",yahoo-match.dotomi.com,True
