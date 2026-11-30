@@ -8,7 +8,8 @@ Manually curated blocklists to refine over time from sites I visit. Entries come
 | --- | --- | --- |
 | [ads-trackers.txt](ads-trackers.txt) | Ads, analytics, advertising identity matching, marketing SDKs, and suspected tracking | Yes |
 | [optional-services.txt](optional-services.txt) | Services I may choose to block: comments, remote fonts, newsletters, consent tools, and bot protection | Yes |
-| [strict.txt](strict.txt) | Combined version of both lists | No; generated |
+| [strict.txt](strict.txt) | Combined version of both Pi-hole lists | No; generated |
+| [browser-filters.txt](browser-filters.txt) | Browser-only cosmetic cleanup and path-specific request rules | Yes |
 
 Subscribe to `ads-trackers.txt` for the baseline. Subscribe to `strict.txt` if you also want to block optional services. Alternatively, subscribe to the two editable lists separately to control their Pi-hole group assignments independently. Subscribing to all three is unnecessary.
 
@@ -77,6 +78,30 @@ Serve the selected `.txt` files at stable HTTP(S) URLs reachable by Pi-hole. URL
 Example URL: `https://YOUR-HOST/blocklists/ads-trackers.txt` (replace with your real hosting address).
 
 The previous `comicbook-*.txt` names have been replaced. Update any existing subscriptions to the new URLs when publishing this version.
+
+## Browser filtering for placeholders and shared hosts
+
+`browser-filters.txt` is a separate browser subscription. It is not included in
+`strict.txt`, `rebuild-lists.txt`, or the Pi-hole rebuild. Pi-hole cannot hide HTML
+elements or block one URL path while allowing other paths on the same hostname.
+
+Import the file's rules into a browser blocker that supports custom Adblock-style
+filters (for example, uBlock Origin's My filters), or host the raw file and add its
+URL as a custom filter-list subscription. Apply/update the browser filters and
+reload the page. Browser installation is separate from the Pi-hole setup.
+
+The initial rules hide Yahoo's top banner and observed ad containers, and block
+specific advertising/analytics paths on its shared CDN. They preserve the Yahoo
+homepage wrapper, normal CDN images/fonts, and video-player scripts. Rules are
+scoped to `www.yahoo.com`; they do not blanket-block those shared hosts.
+
+For future audits: confirm an element's purpose and whether it is present in the
+original HTML before attributing it to a nearby network request. Prefer stable,
+site-scoped CSS classes over positional XPath selectors. For shared hosts, add
+path-specific browser rules supported by observed requests; for dedicated ad or
+tracking hosts, use the Pi-hole lists. Keep uncertain endpoints under review.
+
+Syntax reference: [uBlock Origin static filter documentation](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax).
 
 ## Current review notes
 

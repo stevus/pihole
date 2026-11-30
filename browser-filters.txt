@@ -1,0 +1,22 @@
+[Adblock Plus 2.0]
+! Title: Personal browser filters
+! Description: Cosmetic cleanup and path-specific filtering for shared hosts.
+! Manually maintained. Use in a compatible browser blocker, NOT Pi-hole.
+! Evidence: notes.txt and audits/2026-11-30-yahoo-browser.txt
+
+! Yahoo: remove the reserved top-banner space and observed inline/sidebar ad containers.
+! Never hide the surrounding homepage/content wrapper.
+www.yahoo.com##.cls-ad-top-center
+www.yahoo.com##.ad-container
+
+! Yahoo: advertising code/config on the shared Yahoo CDN.
+||s.yimg.com/aaq/prebid/$script,domain=www.yahoo.com
+||s.yimg.com/eh/prebid-config/$xmlhttprequest,domain=www.yahoo.com
+||s.yimg.com/du/ay/$script,domain=www.yahoo.com
+
+! Yahoo: observed analytics SDKs on the same shared CDN.
+||s.yimg.com/cv/apiv2/cv/apiv2/trueanthem/$script,domain=www.yahoo.com
+||s.yimg.com/rx/ev/lib/comscore-$script,domain=www.yahoo.com
+
+! Yahoo: observed advertising cookie-matching paths on a shopping host.
+||www.temu.com/api/adx/cm/$domain=www.yahoo.com

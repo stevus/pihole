@@ -53,3 +53,13 @@ A second fresh Chrome visit simulated exact-host blocking of ads-trackers.txt:
 news feed and images (105 loaded image elements). Screenshot reviewed after
 scrolling. Empty ad placeholders remain. This is a homepage smoke check, not a
 DNS-level Pi-hole test; sign-in, Mail, search and full video playback were not tested.
+
+2026-11-30 — Browser-level ad cleanup
+Added browser-filters.txt: two Yahoo cosmetic rules and six path-specific
+network rules for observed advertising and tracking on shared hosts. Detailed
+evidence and desktop/mobile simulation results are in
+audits/2026-11-30-yahoo-browser.txt. Generalized maintenance guidance in README.md:
+use exact-host DNS rules for dedicated trackers, URL rules for shared hosts,
+and site-scoped cosmetic rules for server-rendered ad space. Timing alone does
+not establish causation. DNS lists remain unchanged (323 baseline / 335 strict).
+Browser subscription is prepared but not installed in the user's browser.

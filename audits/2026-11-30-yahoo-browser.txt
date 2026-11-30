@@ -1,0 +1,46 @@
+Yahoo browser-filter evidence — 2026-11-30
+
+Top container .cls-ad-top-center appeared at approximately 529 ms after
+navigation, at 1440px viewport width, with height 252px. Its markup and the
+Advertisement text also occur in the original HTTP HTML response. This is
+server-rendered reserved space, not a node created by the later ad scripts.
+The parent XPath /html/body/div[4]/div/div[1] also contains homepage content
+and must not be hidden. The child /html/body/div[4]/div/div[1]/div[1] is the
+banner. .ad-container marks six ad wrappers in the captured source, including
+responsive banner variants and inline/sidebar placements.
+
+Subsequent request starts in the traced visit:
+633ms: securepubads.g.doubleclick.net/tag/js/gpt.js (already in DNS blocklist)
+637ms: s.yimg.com/aaq/prebid/prebid-current.js
+637ms: s.yimg.com/eh/prebid-config/fp-us-desktop.json and bp-fp.json
+639ms: cdn.taboola.com/libtrc/yahooweb-network/loader.js (already in DNS list)
+1962ms: pbs.yahoo.com/openrtb2/auction (already in DNS list)
+
+Additional observed script paths on s.yimg.com:
+/du/ay/wnsrvbjmeprtfrnfx.js — ad optimization; corresponding ay.delivery
+  floorPrice, viewability, and bidding requests observed in the same capture.
+/cv/apiv2/cv/apiv2/trueanthem/ta.c34341.js — analytics SDK.
+/rx/ev/lib/comscore-7-15-0-min.js — audience measurement SDK.
+
+Earlier Yahoo capture also observed www.temu.com/api/adx/cm/ pixel requests.
+Use path filtering, not a host deny that would block the shopping site.
+
+New browser rules: two cosmetic selectors and six network rules. Scope is
+www.yahoo.com (including its subdomains under Adblock domain-match semantics).
+CDN directories are restricted by resource type where applicable. Main Yahoo
+HTML, other CDN resources and video-player code remain outside these rules.
+Unknown obfuscated /du/site/ code and shared YQL endpoints remain unclassified.
+
+Timing is observational, not proof that a nearby script created a node.
+Direct HTML inspection confirms the top-banner origin. Browser rules need a
+compatible browser blocker; these are not Pi-hole domain entries.
+
+Verification:
+Simulated request blocking plus CSS injection in fresh Chrome contexts, with
+existing ads-trackers.txt hosts also blocked. Desktop 1440px: top banner height
+252 -> 0px; mobile 390px: 52 -> 0px. Both had zero visible .ad-container nodes,
+retained homepage content, and loaded images (93 desktop / 80 mobile). Eight
+path-matching requests were blocked in each session. Screenshots reviewed.
+This checks behavior of the selectors and URL/type matching, not an installed
+extension's parser or its initiator-domain handling. No browser extension was
+configured. Pi-hole build.py --check and git diff --check passed.
